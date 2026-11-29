@@ -68,13 +68,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 21 November 2026 - To: 28 November 2026
+From: 22 November 2026 - To: 29 November 2026
 
-JavaScript   4 hrs 37 mins         ██████████████░░░░░░░░░░░   56.02 %
-Markdown     1 hr 4 mins           ███▒░░░░░░░░░░░░░░░░░░░░░   13.08 %
-Other        51 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.44 %
-Astro        42 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 %
-Gosu         16 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 %
+JavaScript   3 hrs 20 mins         ██████████████▒░░░░░░░░░░   57.46 %
+Other        51 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.77 %
+Markdown     27 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.77 %
+Astro        20 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
+Gosu         16 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.85 %
 ```
 
 <!--END_SECTION:waka-->
