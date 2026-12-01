@@ -68,13 +68,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-JavaScript   2 hrs 20 mins         ██████████████▓░░░░░░░░░░   59.11 %
-Other        31 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.03 %
-Markdown     17 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.31 %
-Gosu         16 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.11 %
-HTML         16 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.99 %
+JavaScript   58 mins               ██████████████░░░░░░░░░░░   55.79 %
+Other        31 mins               ███████▒░░░░░░░░░░░░░░░░░   29.84 %
+Markdown     14 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.38 %
 ```
 
 <!--END_SECTION:waka-->
