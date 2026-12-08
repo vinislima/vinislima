@@ -68,9 +68,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Other   6 mins                █████████████████████████   100.00 %
+TypeScript   37 mins               ████████████████░░░░░░░░░   64.66 %
+JavaScript   13 mins               ██████░░░░░░░░░░░░░░░░░░░   23.50 %
+Other        6 mins                ██▓░░░░░░░░░░░░░░░░░░░░░░   10.61 %
+Markdown     0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.22 %
 ```
 
 <!--END_SECTION:waka-->
